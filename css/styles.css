@@ -10971,3 +10971,19 @@ section.resume-section .resume-section-content {
     padding-bottom: 5rem;
   }
 }
+
+/* Reduce space between Education and Skills sections */
+#education {
+  padding-bottom: 2rem !important;
+}
+
+#skills {
+  padding-top: 2rem !important;
+}
+
+@media (min-width: 768px) {
+  #education,
+  #skills {
+    min-height: auto !important;
+  }
+}
